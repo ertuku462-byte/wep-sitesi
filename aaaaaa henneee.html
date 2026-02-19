@@ -1,0 +1,224 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.65">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.7px Arial; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+    span.s2 {font: 14.7px 'Apple Color Emoji'; font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">from flask import Flask</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">app = Flask(__name__)</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">@app.route('/')</span></p>
+<p class="p1"><span class="s1">def ana_sayfa():</span></p>
+<p class="p1"><span class="s1">    return """</span></p>
+<p class="p1"><span class="s1">    &lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;html lang="tr"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;head&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;title&gt;Gizli Proje: Annem&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;style&gt;</span></p>
+<p class="p1"><span class="s1">            /* ULTRA MEGA ARKA PLAN ANİMASYONU */</span></p>
+<p class="p1"><span class="s1">            body { </span></p>
+<p class="p1"><span class="s1">                margin: 0; padding: 0; </span></p>
+<p class="p1"><span class="s1">                background: linear-gradient(-45deg, #000000, #001f3f, #000000, #001122);</span></p>
+<p class="p1"><span class="s1">                background-size: 400% 400%;</span></p>
+<p class="p1"><span class="s1">                animation: gradientBG 10s ease infinite;</span></p>
+<p class="p1"><span class="s1">                color: #fff; </span></p>
+<p class="p1"><span class="s1">                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;</span></p>
+<p class="p1"><span class="s1">                overflow: hidden; </span></p>
+<p class="p1"><span class="s1">                text-align: center;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            @keyframes gradientBG {</span></p>
+<p class="p1"><span class="s1">                0% { background-position: 0% 50%; }</span></p>
+<p class="p1"><span class="s1">                50% { background-position: 100% 50%; }</span></p>
+<p class="p1"><span class="s1">                100% { background-position: 0% 50%; }</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            /* ŞİFRE VE GİRİŞ EKRANI */</span></p>
+<p class="p1"><span class="s1">            #login-screen {</span></p>
+<p class="p1"><span class="s1">                height: 100vh;</span></p>
+<p class="p1"><span class="s1">                display: flex;</span></p>
+<p class="p1"><span class="s1">                flex-direction: column;</span></p>
+<p class="p1"><span class="s1">                justify-content: center;</span></p>
+<p class="p1"><span class="s1">                align-items: center;</span></p>
+<p class="p1"><span class="s1">                animation: fadeIn 2s ease-in-out;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            .neon-input {</span></p>
+<p class="p1"><span class="s1">                background: rgba(0, 0, 0, 0.5);</span></p>
+<p class="p1"><span class="s1">                border: 2px solid #00ffff;</span></p>
+<p class="p1"><span class="s1">                color: #00ffff;</span></p>
+<p class="p1"><span class="s1">                font-size: 1.5rem;</span></p>
+<p class="p1"><span class="s1">                padding: 15px;</span></p>
+<p class="p1"><span class="s1">                border-radius: 10px;</span></p>
+<p class="p1"><span class="s1">                text-align: center;</span></p>
+<p class="p1"><span class="s1">                margin-bottom: 25px;</span></p>
+<p class="p1"><span class="s1">                outline: none;</span></p>
+<p class="p1"><span class="s1">                box-shadow: 0 0 15px #00ffff, inset 0 0 10px #00ffff;</span></p>
+<p class="p1"><span class="s1">                width: 250px;</span></p>
+<p class="p1"><span class="s1">                transition: all 0.3s;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            .neon-input:focus {</span></p>
+<p class="p1"><span class="s1">                box-shadow: 0 0 30px #00ffff, inset 0 0 20px #00ffff;</span></p>
+<p class="p1"><span class="s1">                transform: scale(1.05);</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            .glow-btn {</span></p>
+<p class="p1"><span class="s1">                font-size: 1.5rem;</span></p>
+<p class="p1"><span class="s1">                color: #00ffff;</span></p>
+<p class="p1"><span class="s1">                background: transparent;</span></p>
+<p class="p1"><span class="s1">                border: 2px solid #00ffff;</span></p>
+<p class="p1"><span class="s1">                padding: 15px 40px;</span></p>
+<p class="p1"><span class="s1">                border-radius: 50px;</span></p>
+<p class="p1"><span class="s1">                cursor: pointer;</span></p>
+<p class="p1"><span class="s1">                text-transform: uppercase;</span></p>
+<p class="p1"><span class="s1">                letter-spacing: 3px;</span></p>
+<p class="p1"><span class="s1">                box-shadow: 0 0 15px #00ffff, inset 0 0 15px #00ffff;</span></p>
+<p class="p1"><span class="s1">                transition: all 0.3s ease;</span></p>
+<p class="p1"><span class="s1">                animation: pulse 2s infinite;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            .glow-btn:hover {</span></p>
+<p class="p1"><span class="s1">                background: #00ffff;</span></p>
+<p class="p1"><span class="s1">                color: #000;</span></p>
+<p class="p1"><span class="s1">                box-shadow: 0 0 30px #00ffff, inset 0 0 20px #00ffff;</span></p>
+<p class="p1"><span class="s1">                transform: scale(1.1);</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            @keyframes pulse {</span></p>
+<p class="p1"><span class="s1">                0% { box-shadow: 0 0 15px #00ffff, inset 0 0 15px #00ffff; }</span></p>
+<p class="p1"><span class="s1">                50% { box-shadow: 0 0 30px #00ffff, inset 0 0 30px #00ffff; }</span></p>
+<p class="p1"><span class="s1">                100% { box-shadow: 0 0 15px #00ffff, inset 0 0 15px #00ffff; }</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            /* YÜKLEME (LOADING) EKRANI */</span></p>
+<p class="p1"><span class="s1">            #loading-screen {</span></p>
+<p class="p1"><span class="s1">                display: none;</span></p>
+<p class="p1"><span class="s1">                height: 100vh;</span></p>
+<p class="p1"><span class="s1">                flex-direction: column;</span></p>
+<p class="p1"><span class="s1">                justify-content: center;</span></p>
+<p class="p1"><span class="s1">                align-items: center;</span></p>
+<p class="p1"><span class="s1">                animation: fadeIn 1s ease-in-out;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            .loading-text {</span></p>
+<p class="p1"><span class="s1">                font-size: 1.5rem;</span></p>
+<p class="p1"><span class="s1">                color: #00ffff;</span></p>
+<p class="p1"><span class="s1">                margin-bottom: 20px;</span></p>
+<p class="p1"><span class="s1">                letter-spacing: 2px;</span></p>
+<p class="p1"><span class="s1">                animation: blinkText 1s infinite alternate;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            .progress-bar {</span></p>
+<p class="p1"><span class="s1">                width: 80%;</span></p>
+<p class="p1"><span class="s1">                max-width: 400px;</span></p>
+<p class="p1"><span class="s1">                height: 15px;</span></p>
+<p class="p1"><span class="s1">                background: #111;</span></p>
+<p class="p1"><span class="s1">                border: 1px solid #00ffff;</span></p>
+<p class="p1"><span class="s1">                border-radius: 20px;</span></p>
+<p class="p1"><span class="s1">                overflow: hidden;</span></p>
+<p class="p1"><span class="s1">                box-shadow: 0 0 10px #00ffff;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            .progress-fill {</span></p>
+<p class="p1"><span class="s1">                height: 100%;</span></p>
+<p class="p1"><span class="s1">                width: 0%;</span></p>
+<p class="p1"><span class="s1">                background: #00ffff;</span></p>
+<p class="p1"><span class="s1">                box-shadow: 0 0 15px #00ffff;</span></p>
+<p class="p1"><span class="s1">                transition: width 10s linear; /* 10 saniyede dolar */</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            @keyframes blinkText {</span></p>
+<p class="p1"><span class="s1">                0% { opacity: 0.5; text-shadow: 0 0 5px #00ffff; }</span></p>
+<p class="p1"><span class="s1">                100% { opacity: 1; text-shadow: 0 0 20px #00ffff; }</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            /* SONSUZ SEVGİ EKRANI */</span></p>
+<p class="p1"><span class="s1">            #final-screen {</span></p>
+<p class="p1"><span class="s1">                display: none;</span></p>
+<p class="p1"><span class="s1">                padding-top: 50px;</span></p>
+<p class="p1"><span class="s1">                animation: slideUp 1.5s ease-out;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">            .love-text {</span></p>
+<p class="p1"><span class="s1">                font-size: 2.2rem;</span></p>
+<p class="p1"><span class="s1">                color: #ff0055;</span></p>
+<p class="p1"><span class="s1">                font-weight: bold;</span></p>
+<p class="p1"><span class="s1">                margin: 15px 0;</span></p>
+<p class="p1"><span class="s1">                text-shadow: 0 0 20px rgba(255, 0, 85, 0.9);</span></p>
+<p class="p1"><span class="s1">                opacity: 0;</span></p>
+<p class="p1"><span class="s1">                transform: translateY(20px);</span></p>
+<p class="p1"><span class="s1">                animation: popIn 0.5s ease forwards;</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }</span></p>
+<p class="p1"><span class="s1">            @keyframes slideUp { from { opacity: 0; transform: translateY(50px); } to { opacity: 1; transform: translateY(0); } }</span></p>
+<p class="p1"><span class="s1">            @keyframes popIn { to { opacity: 1; transform: translateY(0); } }</span></p>
+<p class="p1"><span class="s1">        &lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        &lt;div id="login-screen"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;h2 style="color: #fff; font-weight: 300; letter-spacing: 5px; margin-bottom: 30px; text-shadow: 0 0 10px #fff;"&gt;GİZLİ SİSTEME GİRİŞ&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;input type="password" id="passInput" class="neon-input" placeholder="ŞİFRE"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;button class="glow-btn" onclick="checkPassword()"&gt;SİSTEMİ AÇ&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        &lt;div id="loading-screen"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="loading-text" id="status-text"&gt;ANNE-ÇOCUK BAĞLANTISI KURULUYOR...&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div class="progress-bar"&gt;</span></p>
+<p class="p1"><span class="s1">                &lt;div class="progress-fill" id="bar"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        &lt;div id="final-screen"&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;h1 style="color: #fff; text-shadow: 0 0 20px #fff; font-size: 2.8rem; margin-bottom: 30px; animation: pulse 2s infinite;"&gt;İŞLEM BAŞARILI!&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1">            &lt;div id="love-container"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">        &lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">        &lt;script&gt;</span></p>
+<p class="p1"><span class="s1">            function checkPassword() {</span></p>
+<p class="p1"><span class="s1">                var pwd = document.getElementById('passInput').value;</span></p>
+<p class="p1"><span class="s1">                if(pwd === "2015") {</span></p>
+<p class="p1"><span class="s1">                    document.getElementById('login-screen').style.display = 'none';</span></p>
+<p class="p1"><span class="s1">                    document.getElementById('loading-screen').style.display = 'flex';</span></p>
+<p class="p1"><span class="s1">                    </span></p>
+<p class="p1"><span class="s1">                    setTimeout(() =&gt; { document.getElementById('bar').style.width = '100%'; }, 100);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                    setTimeout(() =&gt; { document.getElementById('status-text').innerText = "SEVGİ DOZLARI HESAPLANIYOR..."; }, 3000);</span></p>
+<p class="p1"><span class="s1">                    setTimeout(() =&gt; { document.getElementById('status-text').innerText = "SÜRPRİZ HAZIRLANIYOR..."; }, 6000);</span></p>
+<p class="p1"><span class="s1">                    setTimeout(() =&gt; { document.getElementById('status-text').innerText = "SON YÜKLEME YAPILIYOR..."; }, 8500);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">                    setTimeout(() =&gt; {</span></p>
+<p class="p1"><span class="s1">                        document.getElementById('loading-screen').style.display = 'none';</span></p>
+<p class="p1"><span class="s1">                        document.getElementById('final-screen').style.display = 'block';</span></p>
+<p class="p1"><span class="s1">                        document.body.style.overflow = 'auto'; </span></p>
+<p class="p1"><span class="s1">                        startInfiniteLove();</span></p>
+<p class="p1"><span class="s1">                    }, 10000);</span></p>
+<p class="p1"><span class="s1">                } else {</span></p>
+<p class="p1"><span class="s1">                    alert("HATALI ŞİFRE! ERİŞİM REDDEDİLDİ.");</span></p>
+<p class="p1"><span class="s1">                }</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">            function startInfiniteLove() {</span></p>
+<p class="p1"><span class="s1">                const container = document.getElementById('love-container');</span></p>
+<p class="p1"><span class="s1">                setInterval(() =&gt; {</span></p>
+<p class="p1"><span class="s1">                    let p = document.createElement('p');</span></p>
+<p class="p1"><span class="s1">                    p.className = 'love-text';</span></p>
+<p class="p1"><span class="s1">                    p.innerText = "</span><span class="s2">❤️❤️</span><span class="s1"> ANNE SENİ ÇOK SEVİYORUM </span><span class="s2">❤️❤️</span><span class="s1">";</span></p>
+<p class="p1"><span class="s1">                    container.appendChild(p);</span></p>
+<p class="p1"><span class="s1">                    window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });</span></p>
+<p class="p1"><span class="s1">                }, 200);</span></p>
+<p class="p1"><span class="s1">            }</span></p>
+<p class="p1"><span class="s1">        &lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/html&gt;</span></p>
+<p class="p1"><span class="s1">    """</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">if __name__ == '__main__':</span></p>
+<p class="p1"><span class="s1">    app.run(host='0.0.0.0', port=5000)</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+</body>
+</html>
